@@ -15,3 +15,5 @@ The historical designs are public domain. This repository includes the extracted
 ## CEPR reconstruction matches
 
 The [plate index](books/cepr-plate-index.csv) lists every plate in *Design Elements of Renaissance Embroidery*, vol. 1 with a `[B]` attribution. The [comparison ledger](books/comparisons.csv) records the source scans and the coordinates of the verified excerpts shown in the gallery. CEPR cites several Belin witnesses, including the 1872 Cocheris facsimile. A shared design does not establish which physical copy the CEPR editors used.
+
+The [alignment ledger](books/cepr-aligned-excerpts.csv) includes plate 15 and both verified plate 69 excerpts found by the staged search. The gallery shows one comparison per historical grid.
