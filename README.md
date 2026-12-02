@@ -2,7 +2,7 @@
 
 This draft contains 33 existing Sjónabók grids. The chart ledger contains 13 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://sjonabok.github.io/sjonabok-data-belin1515/)
+- [Browse and download TXT grids](https://sjonabok.github.io/data-belin1515/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/belin15xxsensuyvenbnfbtv1b10548017k)
 
