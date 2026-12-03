@@ -6,7 +6,7 @@ This draft contains 33 existing Sjónabók grids. The chart ledger contains 13 e
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/belin15xxsensuyvenbnfbtv1b10548017k)
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/sjonabok/digitiser/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
 
 Counted white-line plates n9 to n41 read (n17, n16, n19, n20, n23, n33 are freehand over a grid; n40 blank-ish). Alphabets n42 to n44 filed on Stafróf. Freehand scroll plates n45 to n54 not read.
 
